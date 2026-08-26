@@ -1,0 +1,4 @@
+Replace Line 22 in .venv/lib/python3.x/site_packages/pycolmap/scene_manager.py
+
+with:
+    INVALID_POINT3D = np.iinfo(np.uint64).max
